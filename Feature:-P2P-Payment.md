@@ -1,1 +1,0 @@
-Here is the story detail for a feature.
